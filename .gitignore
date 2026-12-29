@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.vscode/
+.agents/
+.claude/
+.aider-desk/
+skills-lock.json
+*.zip
