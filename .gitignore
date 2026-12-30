@@ -13,3 +13,7 @@ __pycache__/
 .aider-desk/
 skills-lock.json
 *.zip
+
+node_modules/
+dist/
+.vercel/
